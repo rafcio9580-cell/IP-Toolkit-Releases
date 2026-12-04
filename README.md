@@ -11,11 +11,26 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 
 ## CHANGELOG
 
+### [1.4.1] - 2026-12-04
+
+- Zmiana ikon w polach IP. C - kopiuj, P - wklej, X - wyczyść
+
+- Poprawiono walidacje adresów w polach IP
+
+- Poprawiono działanie poleceń ping/tracert
+
+- Poprawiono wyświetlanie informacji i błędów w logu
+
+- Poprawiono polskie znaki w logu (netsh, ipconfig, ping)
+
+- Limit długości logu
+
+
 ### [1.4.0] - 2026-09-21
+
 - Dodano możliwość zmiany adresu MAC wybranej karty sieciowej.
 
 - Poprawki błędów i usprawnienia w działaniu niektórych funkcji.
-
 
 
 ### [1.3.0] - 2026-09-19
@@ -29,7 +44,6 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 - Poprawiono marginesy i odstępy w interfejsie użytkownika.
 
 
-
 ### [1.2.0] - 2026-07-05
 
 - Dodano funkcję IP release/renew, oraz Flush DNS.
@@ -39,7 +53,6 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 - Zmiany pozycji przycisków i kontrolek.
 
 - Poprawki błędów i usprawnienia.
-
 
 
 ### [1.1.0] - 2026-06-17
