@@ -23,7 +23,7 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 
 - Poprawiono polskie znaki w logu (netsh, ipconfig, ping)
 
-- Limit długości logu
+- Zmiana limitu długości logu
 
 
 ### [1.4.0] - 2026-09-21
