@@ -13,7 +13,11 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 
 ### [1.4.1] - 2026-12-04
 
-- Zmiana ikon w polach IP. C - kopiuj, P - wklej, X - wyczyść
+- Dodano możliwość zmiany MTU wybranej karty sieciowej (beta)
+
+- Dodano możliwość zmiany prędkości portu wybranej karty sieciowej (beta)
+
+- Zmiana ikon w polach IP: C - kopiuj, P - wklej, X - wyczyść
 
 - Poprawiono walidacje adresów w polach IP
 
