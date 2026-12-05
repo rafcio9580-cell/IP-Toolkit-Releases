@@ -11,6 +11,11 @@ Jeżeli nie posiadasz, lub nie chcesz instalować dodatkowych pakietów, pobierz
 
 ## CHANGELOG
 
+### [1.4.2] - 2026-12-05
+
+- Dodano możliwość włączania/wyłączania Jumbo Frame (beta)
+
+
 ### [1.4.1] - 2026-12-04
 
 - Dodano możliwość zmiany MTU wybranej karty sieciowej (beta)
